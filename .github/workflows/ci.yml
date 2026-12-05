@@ -10,3 +10,9 @@ jobs:
     steps:
       - name: Hello from CI
         run: echo "Hello from CI! Workflow is running."
+
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run tests
+        run: pytest
