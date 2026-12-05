@@ -1,0 +1,5 @@
+fastapi
+httpx
+sqlalchemy
+psycopg[binary]
+pytest
