@@ -1,5 +1,5 @@
-fastapi
-httpx
-sqlalchemy
-psycopg[binary]
-pytest
+fastapi==0.165.2
+httpx==0.29.0
+sqlalchemy==2.1.10
+psycopg[binary]==3.3.9
+pytest==9.2.0
