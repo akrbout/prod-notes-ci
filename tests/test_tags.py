@@ -6,7 +6,7 @@ def test_filter_by_tag_returns_only_matching(client, auth_headers, existing_note
     # Act
     response = client.get(
         "/notes",
-        params={"tag": "home"},
+        params={"tag": "work"},
         headers=auth_headers,
     )
 
