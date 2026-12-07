@@ -10,6 +10,8 @@ from app.models import Note, User
 
 app = FastAPI(title="Notes App")
 
+Base.metadata.create_all(bind=engine)
+
 
 class NoteIn(BaseModel):
     title: str = Field(min_length=1)
