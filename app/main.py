@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 from app.database import Base, engine, get_db
 from app.models import Note, User
 
-app = FastAPI(title="Notes App")
+app = FastAPI(title="Notes App v2")
 
 Base.metadata.create_all(bind=engine)
 
